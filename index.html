@@ -4,18 +4,19 @@
     <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Tic Tac Toe Game</title>
 </head>
 <body>
-    <main>        
-            <h1>Tic Tac Toe</h1>
-        
-        <div class="msg-container hide">
+    <main class="app">
+        <h1>Tic Tac Toe</h1>
+
+        <div class="msg-container hide" role="status" aria-live="polite">
             <p id="msg">Winner</p>
             <button id="new-game">New Game</button>
         </div>
+
         <div class="container">
-            <div class="game"> 
+            <div class="game" aria-label="Tic Tac Toe Board">
                 <button class="box"></button>
                 <button class="box"></button>
                 <button class="box"></button>   
@@ -27,7 +28,10 @@
                 <button class="box"></button>
             </div>
         </div>
-        <button id="reset-btn">Reset Game</button>
+
+        <div class="actions">
+            <button id="reset-btn">Reset Game</button>
+        </div>
     </main>
     <script src="script.js"></script>
 </body>
